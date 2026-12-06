@@ -1,0 +1,9 @@
+# Tested with Python 3.13 on macOS 15
+numpy
+pandas
+pyarrow          # needed to read the .parquet data files
+scikit-learn>=1.2
+matplotlib
+seaborn
+torch            # for the neural network notebook
+jupyter
