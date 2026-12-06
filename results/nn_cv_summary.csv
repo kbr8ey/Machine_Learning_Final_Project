@@ -1,0 +1,7 @@
+Model,Metric,Mean,Std
+"PyTorch MLP (64,)",ROC-AUC,0.6613,0.0037
+"PyTorch MLP (64,)",Log loss,0.6378,0.0021
+"PyTorch MLP (64,)",Accuracy,0.6329,0.0026
+"PyTorch MLP (64,)",Precision,0.6885,0.007
+"PyTorch MLP (64,)",Recall,0.3996,0.0021
+"PyTorch MLP (64,)",F1,0.5057,0.0021
